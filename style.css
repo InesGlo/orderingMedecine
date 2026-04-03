@@ -1,5 +1,3 @@
-/* Frontend Styles - Secure Online Medicine Ordering System */
-
 /* Global Styles */
 :root {
     --primary-color: #2c3e50;
@@ -244,19 +242,6 @@ body {
     background: #fff9e6;
 }
 
-/* Pharmacy Location Styles */
-.pharmacy-map {
-    height: 300px;
-    border-radius: var(--border-radius);
-    overflow: hidden;
-    margin-bottom: 1rem;
-}
-
-.pharmacy-distance {
-    color: var(--secondary-color);
-    font-weight: 600;
-}
-
 /* Dashboard Styles */
 .dashboard-card {
     background: white;
@@ -335,6 +320,46 @@ body {
         padding: 0.4rem 1rem;
         font-size: 0.9rem;
     }
+}
+
+/* Timeline Styles */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 20px;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -15px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-content {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.timeline-content h6 {
+    margin: 0 0 10px 0;
+    color: var(--primary-color);
+}
+
+.timeline-content p {
+    margin: 0 0 5px 0;
+    font-size: 0.9rem;
 }
 
 /* Print Styles */
