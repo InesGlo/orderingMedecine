@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Online Medicine Ordering System - Musanze District, Rwanda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation will be loaded here -->
+        <nav id="navbar"></nav>
+        
+        <!-- Main content will be loaded here -->
+        <main id="main-content"></main>
+        
+        <!-- Footer -->
+        <footer class="bg-dark text-white text-center py-3 mt-5">
+            <div class="container">
+                <p>&copy; 2024 Medicine Ordering System. Serving Musanze District, Rwanda.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Google Maps API -->
+    <script async defer
+            src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBvG9V7T7nQhH9f7c6f3b3&callback=initMap">
+    </script>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.4.3/bcrypt.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Initialize Google Maps callback
+        function initMap() {
+            if (window.app) {
+                window.app.initializeMap();
+            }
+        }
+        
+        // Initialize application
+        document.addEventListener('DOMContentLoaded', function() {
+            MedicineApp.init();
+        });
+    </script>
+</body>
+</html>
